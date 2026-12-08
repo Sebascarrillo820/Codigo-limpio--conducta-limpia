@@ -47,7 +47,31 @@ Llevé este aprendizaje a una actividad académica en la que debía trabajar en 
 Me comprometo a actuar siempre con honestidad, respeto y responsabilidad en mis actividades académicas y laborales, cumplir con mis obligaciones, reconocer mis errores y tratar a todas las personas con igualdad y respeto. Buscaré aplicar estos valores diariamente para convertirme en un profesional íntegro, confiable y comprometido con mi trabajo.
 
 **Commit realizado:**\
-- \[x\] Sí - \[ \] No
+- \[X\] Sí - \[ \] No
 
 **Mensaje del commit:** \`\`
 
+------------------------------------------------------------------------
+
+# Misión 2 -- Mi estilo de liderazgo
+
+**Tema o nombre de la misión:** Imagina que estás trabajando en un equpipo  de desarrollo de software y debes orientar a tus compañeros. Selecciona la respuesta que más se acerque a tu comportamiento habitual.
+
+**1. ¿Qué aprendí?**
+
+Aprendí que un buen líder no siempre necesita dar órdenes o supervisar cada actividad. También puede liderar confiando en las capacidades de los demás, respetando sus ideas y permitiéndoles desarrollar sus habilidades.
+
+**2. ¿Cómo lo apliqué?**
+
+Aplico esto cuando trabajo en equipo, permitiendo que cada integrante realizara sus actividades con libertad y responsabilidad. Respeté las opiniones de mis compañeros y ofrecí mi ayuda cuando fue necesario, sin intervenir innecesariamente en sus decisiones.
+
+**Mi compromiso personal para esta misión:**
+
+Me comprometo a seguir fortaleciendo mi confianza en los demás, respetar su autonomía y estar dispuesto a brindar orientación cuando la necesiten. También procuraré mantener una buena comunicación para que el trabajo en equipo sea organizado y eficiente.
+
+**Commit realizado:**\
+- \[X\] Sí - \[ \] No
+
+**Mensaje del commit:** \`
+
+------------------------------------------------------------------------
