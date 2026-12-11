@@ -76,9 +76,9 @@ Me comprometo a seguir fortaleciendo mi confianza en los demás, respetar su aut
 
 ------------------------------------------------------------------------
 
-# Misión 3 --  Daily y retrospectiva: 9 Dic Trabajo en Equipo
+# Misión 4 --  Traducir código a personas: 10 Dic Comunicación eficaz 
 
-**Tema o nombre de la misión:** Teniendo en cuenta el rol que tomo cada uno en la clase los cuales fueron Product Owner, Scrum Master, Desarrolladores y QA escribe:
+**Misión:** Teniendo en cuenta el rol que tomo cada uno en la clase los cuales fueron Product Owner, Scrum Master, Desarrolladores y QA escribe:
 * Lo que aporto a un equipo
 * Lo que debo mejorar
 
@@ -98,3 +98,26 @@ Me comprometo a mejorar mi comunicación, participar más activamente en el equi
 - \[X\] Sí - \[ \] No
 
 **Mensaje del commit:** git commit -m "Identifiquen sus aportes al equipo, los aspectos que deben mejorar y reflexionen sobre lo aprendido, cómo lo aplicaron y a qué se comprometen."\`
+
+------------------------------------------------------------------------
+
+# Misión 4 --  Daily y retrospectiva: 9 Dic Trabajo en Equipo
+
+**Misión:** Escribe qué cambiaré en mi forma de comunicarme con clientes y compañeros.
+
+**1. ¿Qué aprendí?**
+
+Aprendí que una buena comunicación es fundamental en el desarrollo de proyectos, ya que no basta con saber programar, también es importante saber explicar nuestras ideas y entender las necesidades de otras personas.
+
+**2. ¿Cómo lo apliqué?**
+
+Lo apliqué al expresar mis ideas de manera más clara, escuchar a mis compañeros y comprender que debo adaptar mi lenguaje dependiendo de la persona con la que esté hablando.
+
+**Mi compromiso personal para esta misión:**
+
+Me comprometo a mejorar mi comunicación, ser más claro al explicar mis ideas, escuchar activamente a los demás y evitar utilizar términos técnicos innecesarios cuando me comunique con clientes o personas que no tengan conocimientos de programación.
+
+**Commit realizado:**\
+- \[X\] Sí - \[ \] No
+
+**Mensaje del commit:** git commit -m "Identifiquen qué cambiarán en su forma de comunicarse con clientes y compañeros, y reflexionen sobre lo aprendido, cómo lo aplicaron y a qué se comprometen."\`
