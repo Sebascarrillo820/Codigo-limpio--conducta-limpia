@@ -19,7 +19,7 @@ bitácora.
 
 ------------------------------------------------------------------------
 
-# Misión 1 -- Antes de empezar
+# Misión 1 --  Código limpio:  4 Dic Ética y valores
 
 **Tema:** ¿Qué es para mí ser un profesional ético en el mundo del
 software?\
@@ -53,7 +53,7 @@ Me comprometo a actuar siempre con honestidad, respeto y responsabilidad en mis 
 
 ------------------------------------------------------------------------
 
-# Misión 2 -- Mi estilo de liderazgo
+# Misión 2 -- Tech lead por un día: 7 Dic Liderazgo
 
 **Tema o nombre de la misión:** Imagina que estás trabajando en un equpipo  de desarrollo de software y debes orientar a tus compañeros. Selecciona la respuesta que más se acerque a tu comportamiento habitual.
 
@@ -72,6 +72,29 @@ Me comprometo a seguir fortaleciendo mi confianza en los demás, respetar su aut
 **Commit realizado:**\
 - \[X\] Sí - \[ \] No
 
-**Mensaje del commit:** \`
+**Mensaje del commit:** git commit -m "Escriban una situación de la etapa productiva en la que podrían liderar sin tener un cargo, y detallen qué harían."\`
 
 ------------------------------------------------------------------------
+
+# Misión 3 --  Daily y retrospectiva: 9 Dic Trabajo en Equipo
+
+**Tema o nombre de la misión:** Teniendo en cuenta el rol que tomo cada uno en la clase los cuales fueron Product Owner, Scrum Master, Desarrolladores y QA escribe:
+* Lo que aporto a un equipo
+* Lo que debo mejorar
+
+**1. ¿Qué aprendí?**
+
+Aprendí que el trabajo en equipo requiere comunicación, responsabilidad y compromiso por parte de todos. También comprendí que cada rol, ya sea Product Owner, Scrum Master, Desarrollador o QA, cumple una función importante para alcanzar los objetivos.
+
+**2. ¿Cómo lo apliqué?**
+
+Lo apliqué realizando mis responsabilidades de manera autónoma, aportando ideas, buscando soluciones a los problemas y respetando el trabajo y las opiniones de mis compañeros.
+
+**Mi compromiso personal para esta misión:**
+
+Me comprometo a mejorar mi comunicación, participar más activamente en el equipo, cumplir con mis responsabilidades y apoyar a mis compañeros cuando lo necesiten para lograr mejores resultados en conjunto.
+
+**Commit realizado:**\
+- \[X\] Sí - \[ \] No
+
+**Mensaje del commit:** git commit -m "Identifiquen sus aportes al equipo, los aspectos que deben mejorar y reflexionen sobre lo aprendido, cómo lo aplicaron y a qué se comprometen."\`
