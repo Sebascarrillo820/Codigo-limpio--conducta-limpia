@@ -121,3 +121,28 @@ Me comprometo a mejorar mi comunicación, ser más claro al explicar mis ideas, 
 - \[X\] Sí - \[ \] No
 
 **Mensaje del commit:** git commit -m "Identifiquen qué cambiarán en su forma de comunicarse con clientes y compañeros, y reflexionen sobre lo aprendido, cómo lo aplicaron y a qué se comprometen."\`
+
+------------------------------------------------------------------------
+
+# Misión 5 --   DEBUGGING DE LA VIDA REAL: 11 de diciembre
+
+**Misión:** Escribe qué cambiaré en mi forma de comunicarme con clientes y compañeros.
+
+**1. ¿Qué aprendí?**
+
+Aprendí que resolver problemas en equipo requiere comunicación, colaboración y paciencia. También comprendí que escuchar diferentes opiniones y compartir ideas permite encontrar soluciones más efectivas.
+
+**2. ¿Cómo lo apliqué?**
+
+Lo apliqué participando en las actividades grupales, aportando ideas para resolver los problemas, escuchando a mis compañeros y buscando soluciones en conjunto cuando se presentaban dificultades.
+
+**Mi compromiso personal para esta misión:**
+
+Me comprometo a mantener una buena comunicación con mi equipo, aportar soluciones en lugar de enfocarme únicamente en los problemas y colaborar con mis compañeros para alcanzar los objetivos comunes.
+
+**Commit realizado:**\
+- \[X\] Sí - \[ \] No
+
+**Mensaje del commit:** git commit -m "Aprendí que resolver problemas en equipo requiere comunicación, colaboración y escuchar diferentes ideas."
+
+git commit -m "Lo aplicaré cuando trabaje en equipo durante mi etapa productiva, aportando soluciones y apoyando a mis compañeros."\`
