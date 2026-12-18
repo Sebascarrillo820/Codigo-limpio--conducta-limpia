@@ -126,7 +126,7 @@ Me comprometo a mejorar mi comunicación, ser más claro al explicar mis ideas, 
 
 # Misión 5 --   DEBUGGING DE LA VIDA REAL: 11 de diciembre
 
-**Misión:** Escribe qué cambiaré en mi forma de comunicarme con clientes y compañeros.
+**Misión:** Resolución de problemas.
 
 **1. ¿Qué aprendí?**
 
@@ -146,3 +146,47 @@ Me comprometo a mantener una buena comunicación con mi equipo, aportar solucion
 **Mensaje del commit:** git commit -m "Aprendí que resolver problemas en equipo requiere comunicación, colaboración y escuchar diferentes ideas."
 
 git commit -m "Lo aplicaré cuando trabaje en equipo durante mi etapa productiva, aportando soluciones y apoyando a mis compañeros."\`
+
+------------------------------------------------------------------------
+
+# Misión 6 --   EMOCIONES EN JUEGO: SIENTE, DECIDE Y ACTÚA: 14 de diciembre
+
+**Misión:** Inteligencia emocional.
+
+**1. ¿Qué aprendí?**
+
+Descubrí que en situaciones difíciles puedo sentir frustración o estrés, especialmente cuando las cosas no salen como esperaba. Sin embargo, también comprendí que puedo mantener la calma y buscar soluciones antes de reaccionar.
+
+**2. ¿Cómo lo apliqué?**
+
+Normalmente intento encontrar una solución por mi cuenta, analizo el problema y busco diferentes alternativas. En ocasiones puedo frustrarme, pero trato de mantener la calma y continuar hasta resolverlo.
+
+**Mi compromiso personal para esta misión:**
+
+Me comprometo a controlar mejor mis emociones, tener paciencia ante las dificultades, pensar antes de actuar y mantener una actitud positiva. También aprenderé a pedir ayuda cuando sea necesario, sin dejar que la frustración afecte mi desempeño o mi relación con los demás.
+
+**Commit realizado:**\
+- \[X\] Sí - \[ \] No
+
+**Mensaje del commit:** git commit -m "Reflexionen sobre las emociones que identificaron, cómo reaccionan ante situaciones difíciles y a qué acciones se comprometen para gestionar mejor sus emociones."\`
+
+------------------------------------------------------------------------
+
+# Misión 7 --   MISIÓN #7 – CAMBIO DE REQUERIMIENTOS / MI VERSIÓN PROFESIONAL: 15 de diciembre
+
+**Misión:** Adaptabilidad – Release 1.0.
+
+**1. ¿Qué aprendere?**
+
+Aprenderé React, una biblioteca de JavaScript que permite crear interfaces de usuario dinámicas e interactivas para aplicaciones web.
+
+**2. ¿Cómo lo hare?**
+
+Lo haré mediante cursos gratuitos, tutoriales en YouTube y documentación oficial. También practicaré creando pequeños proyectos para aplicar lo aprendido y mejorar mis habilidades de programación.
+
+**Commit realizado:**\
+- \[X\] Sí - \[ \] No
+
+**Mensaje del commit:** git commit -m "En los próximos 3 meses aprenderé React para fortalecer mis conocimientos de desarrollo web."
+
+git commit -m "Lo haré así: estudiaré con cursos y tutoriales, consultaré la documentación oficial y desarrollaré pequeños proyectos para practicar."\`
